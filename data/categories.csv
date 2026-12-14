@@ -263,3 +263,27 @@ week,period_start,category,category_slug,jobs,share,avg_fixed_usd,median_fixed_u
 2026-W49,2026-11-30,Data Science & Analytics,data-science-analytics,451,0.024,391,100,32
 2026-W49,2026-11-30,IT & Networking,it-networking,352,0.019,2765,200,39
 2026-W49,2026-11-30,Legal,legal,315,0.017,431,250,53
+2026-W50,2026-12-07,Design & Creative,design-creative,4925,0.275,567,100,23
+2026-W50,2026-12-07,Sales & Marketing,sales-marketing,4106,0.229,841,150,20
+2026-W50,2026-12-07,"Web, Mobile & Software Dev",web-mobile-software-dev,2638,0.147,1075,106,28
+2026-W50,2026-12-07,Admin Support,admin-support,1663,0.093,538,55,15
+2026-W50,2026-12-07,Engineering & Architecture,engineering-architecture,897,0.05,3904,150,24
+2026-W50,2026-12-07,Accounting & Consulting,accounting-consulting,893,0.05,1666,200,28
+2026-W50,2026-12-07,Writing,writing,632,0.035,449,90,30
+2026-W50,2026-12-07,Translation,translation,549,0.031,303,50,17
+2026-W50,2026-12-07,Customer Service,customer-service,501,0.028,468,100,15
+2026-W50,2026-12-07,Data Science & Analytics,data-science-analytics,472,0.026,788,100,32
+2026-W50,2026-12-07,IT & Networking,it-networking,354,0.02,3744,300,38
+2026-W50,2026-12-07,Legal,legal,283,0.016,6415,150,45
+2026-W51,2026-12-14,Design & Creative,design-creative,755,0.267,313,80,20
+2026-W51,2026-12-14,Sales & Marketing,sales-marketing,619,0.218,539,150,21
+2026-W51,2026-12-14,"Web, Mobile & Software Dev",web-mobile-software-dev,383,0.135,697,150,30
+2026-W51,2026-12-14,Admin Support,admin-support,252,0.089,280,60,16
+2026-W51,2026-12-14,Accounting & Consulting,accounting-consulting,146,0.052,1745,213,29
+2026-W51,2026-12-14,Engineering & Architecture,engineering-architecture,144,0.051,969,150,24
+2026-W51,2026-12-14,Translation,translation,127,0.045,250,40,14
+2026-W51,2026-12-14,Writing,writing,117,0.041,175,80,25
+2026-W51,2026-12-14,Customer Service,customer-service,86,0.03,255,33,15
+2026-W51,2026-12-14,Data Science & Analytics,data-science-analytics,82,0.029,2377,150,42
+2026-W51,2026-12-14,IT & Networking,it-networking,65,0.023,426,150,41
+2026-W51,2026-12-14,Legal,legal,57,0.02,911,250,60
